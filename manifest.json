@@ -1,0 +1,33 @@
+{
+  "name": "PS Logistics Amazon",
+  "short_name": "PS Logistics",
+  "description": "Aplicativo operacional para registros, checklist e atalhos de PS Logistics.",
+  "id": "./amazon-ps-logistics.html",
+  "start_url": "./amazon-ps-logistics.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "background_color": "#0d0f0e",
+  "theme_color": "#ff9900",
+  "orientation": "portrait-primary",
+  "categories": ["productivity", "business", "utilities"],
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
